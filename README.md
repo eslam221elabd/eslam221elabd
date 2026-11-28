@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Eslam 👋
+Junior Data Analyst based in Cairo, Egypt, with a Computer Engineering background and experience in Python, ML and NLP.
 
-<!--
-**eslam221elabd/eslam221elabd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I work with
+- **Analysis:** Python (Pandas, NumPy, Matplotlib, Seaborn)
+- **BI:** Power BI (DAX, dashboards), Google Sheets
+- **Data:** SQL (learning), PostgreSQL
 
-Here are some ideas to get you started:
+## Featured project
+- [HR Employee Attrition Analysis](link-here): Power BI dashboard + Python analysis of 1,470 employees
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Connect
+[LinkedIn](https://www.linkedin.com/in/eslam-elabd-a15479245/)
