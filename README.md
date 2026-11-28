@@ -7,7 +7,7 @@ Junior Data Analyst based in Cairo, Egypt, with a Computer Engineering backgroun
 - **Data:** SQL (learning), PostgreSQL
 
 ## Featured project
-- [HR Employee Attrition Analysis](link-here): Power BI dashboard + Python analysis of 1,470 employees
+- [HR Employee Attrition Analysis](https://github.com/eslam221elabd/hr-attrition-analysis): Power BI dashboard + Python analysis of 1,470 employees
 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/eslam-elabd-a15479245/)
