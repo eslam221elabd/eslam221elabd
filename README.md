@@ -4,7 +4,7 @@ Junior Data Analyst based in Cairo, Egypt, with a Computer Engineering backgroun
 ## What I work with
 - **Analysis:** Python (Pandas, NumPy, Matplotlib, Seaborn)
 - **BI:** Power BI (DAX, dashboards), Google Sheets
-- **Data:** SQL , PostgreSQL
+- **Data:** SQL , PostgreSQL , MongoDB
 
 ## Featured project
 - [HR Employee Attrition Analysis](https://github.com/eslam221elabd/hr-attrition-analysis): Power BI dashboard + Python analysis of 1,470 employees
